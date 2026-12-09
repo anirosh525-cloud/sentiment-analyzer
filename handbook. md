@@ -1,0 +1,93 @@
+SENTIMENT ANALYZER
+
+Project Handbook
+
+1. Introduction
+
+Sentiment Analyzer is a Python-based project used to identify the sentiment of a given text. It analyzes the words entered by the user and classifies the text into Positive, Negative, or Neutral.
+
+2. Objective
+
+The main objective of this project is to understand the feelings and opinions expressed in text using Python programming.
+
+3. Technologies Used
+
+* Programming Language: Python
+* Platform: OneCompiler
+* Version Control: GitHub
+
+4. Project Description
+
+The Sentiment Analyzer accepts a sentence from the user and checks the words against predefined positive and negative word lists.
+
+Based on the number of positive and negative words, it displays the final sentiment.
+
+5. Features
+
+* Accepts text input from users.
+* Identifies positive words.
+* Identifies negative words.
+* Classifies text into three categories.
+* Displays the sentiment result.
+* Simple and user-friendly program.
+
+6. Working Principle
+
+1. The user enters a sentence.
+2. The program converts the sentence into lowercase.
+3. The sentence is divided into individual words.
+4. The program checks each word against positive and negative word lists.
+5. It counts positive and negative words.
+6. It displays the final sentiment.
+
+7. Sentiment Categories
+
+Positive: Indicates happiness, satisfaction, or good opinions.
+
+Negative: Indicates sadness, dissatisfaction, or bad opinions.
+
+Neutral: Indicates that no positive or negative words were identified.
+
+8. Sample Output
+
+Input:
+I love this project.
+
+Output:
+
+* Sentiment: POSITIVE
+* Positive Words: 1
+* Negative Words: 0
+
+9. Advantages
+
+* Easy to understand and use.
+* Beginner-friendly Python project.
+* Does not require external libraries.
+* Provides quick results.
+* Helps understand basic text processing.
+
+10. Limitations
+
+* Uses predefined words.
+* May not understand sarcasm.
+* May not correctly identify complex sentences.
+* Supports only the words included in its lists.
+
+11. Future Enhancements
+
+* Add more positive and negative words.
+* Support multiple languages.
+* Develop a graphical user interface.
+* Improve accuracy using machine learning.
+* Analyze customer reviews and social media comments.
+
+12. Conclusion
+
+The Sentiment Analyzer is a simple Python project that identifies the basic sentiment of user-entered text. This project helps beginners understand Python programming, conditional statements, loops, and basic Natural Language Processing concepts.
+
+13. Author
+
+Project Name: Sentiment Analyzer
+Programming Language: Python
+Project Type: Mini Project
